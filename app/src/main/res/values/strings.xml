@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Inventario SQLite</string>
+    <string name="abrir_drawer">Abrir menú lateral</string>
+    <string name="cerrar_drawer">Cerrar menú lateral</string>
+</resources>
